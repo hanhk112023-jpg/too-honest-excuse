@@ -1,20 +1,20 @@
 """The honest excuse for a missed deadline, in one line.
 
-The confession is specific and small: the easy tenth polished three
-times to feel productive, the hard part treated like a haunted house,
-and a panic-finish at exactly the speed that was available all week.
-Honest enough to be recognisable from your own working week, with the
-twist saved for the end.
+Too honest to be safe: cosmetic file-renaming to feel in control,
+lightning-fast Slack replies to look busy, the hard part avoided
+like eye contact, then a 90-minute panic-finish that proves the
+bottleneck was never the work. It was the worker.
 """
 
 import os
 import sys
 
 EXCUSE = (
-    "Sorry it's late: I polished the easy 10% three times to feel "
-    "productive, treated the hard part like a haunted house, then "
-    "panic-finished it in two hours at exactly the speed I could "
-    "have worked all week."
+    "Sorry it's late: I renamed files final_v2_REAL to feel in "
+    "control, answered Slack in 8 seconds all week to perform "
+    "busyness, avoided the hard part like eye contact, then "
+    "finished it in 90 panic-minutes — so, professionally "
+    "speaking, the bottleneck was me."
 )
 
 

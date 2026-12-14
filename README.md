@@ -6,9 +6,10 @@
 
 One line, at most 280 characters: the excuse you give your boss for a
 missed deadline, honest in a way that is slightly too honest to be
-safe — the easy tenth polished three times to feel productive, the
-hard part treated like a haunted house, and a two-hour panic-finish
-at exactly the speed that was available all week.
+safe — files renamed `final_v2_REAL` to feel in control, Slack
+answered in 8 seconds all week to perform busyness, the hard part
+avoided like eye contact, then a 90-minute panic-finish proving
+that, professionally speaking, the bottleneck was me.
 
 ## Run it
 
